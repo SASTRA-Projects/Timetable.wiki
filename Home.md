@@ -16,7 +16,7 @@ In the history of [`SASTRA DEEMED To Be University`](https://www.sastra.edu) has
 Yet, timetable for classes has been calculated manually (at least until `Jan 2025`).
 Such complex and mundane tasks should be automated; focusing on the main tasks, not spending time on scheduling classes.
 
-In short, this project aims at automating timetable generation using the data stored in the [database](https://en.wikipedia.org/wiki/Database)a, with no conflict of classes (which was never a problem).
+In short, this project aims at automating timetable generation using the data stored in the [database](https://en.wikipedia.org/wiki/Database), with no conflict of classes (which was never a problem).
 
 ## License
 This project is licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). See the [LICENSE](LICENSE) file for details.
